@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maskatshovo.github.io/sitemap.xml
